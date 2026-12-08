@@ -95,8 +95,11 @@ iceman/
 
 ## Author
 
-Büşra Şahin. First written in May 2023 as a Python and GUI programming project; cleaned up and documented in 2026.
+Büşra Şahin: game design, level design, artwork and code.
+First version written in May 2023; cleaned up and documented in December 2026.
+
+Music and sound effects are third-party files taken from free online sources.
 
 ## License
 
-The source code is released under the [MIT License](LICENSE). Some image and sound assets come from third-party sources; they are included only for this non-commercial project and are not covered by the license.
+The source code and the artwork are released under the [MIT License](LICENSE). The music and sound effects in `assets/sounds/` are third-party files; they are included only for this non-commercial project and are not covered by the license.
